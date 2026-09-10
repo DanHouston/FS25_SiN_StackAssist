@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<l10n>
+    <texts>
+        <text name="stackAssist_title" text="FS25 SiN Stack Assist" />
+        <text name="stackAssist_description" text="Side-loading stacking assist for manual implement-based trailer loading." />
+        <text name="stackAssist_enable" text="Enable stacking assist" />
+        <text name="stackAssist_disable" text="Disable stacking assist" />
+        <text name="stackAssist_sideLoading" text="Side loading" />
+        <text name="stackAssist_debug" text="Debug mode" />
+        <text name="input_STACKASSIST_STACK" text="Transfer implement stack" />
+        <text name="input_STACKASSIST_TOGGLE" text="Enable/disable Stack Assist" />
+        <text name="input_STACKASSIST_DEBUG" text="Enable/disable Stack Assist debug" />
+    </texts>
+</l10n>

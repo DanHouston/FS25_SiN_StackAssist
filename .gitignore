@@ -1,0 +1,16 @@
+# Local test dependencies and Python caches
+.test-tools/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Generated packages and local logs
+dist/
+*.zip
+*.log
+
+# Local editor/agent settings
+.vscode/
+.idea/
+.codex/
+.agents/

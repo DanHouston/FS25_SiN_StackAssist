@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="100">
+    <author>Repton</author>
+    <version>1.0.0.0</version>
+    <title>
+        <en>FS25 SiN Stack Assist</en>
+    </title>
+    <description>
+        <en>Explicit side-loading stack transfer from a manual implement into tension-belt trailers. No ground pickup, rear loading, unloading, or generic autoload behavior.</en>
+    </description>
+    <iconFilename>icons/store_icon.dds</iconFilename>
+    <multiplayer supported="true" />
+    <extraSourceFiles>
+        <sourceFile filename="StackAssistInstaller.lua" />
+        <sourceFile filename="scripts/StackAssistConfig.lua" />
+        <sourceFile filename="scripts/StackAssistVolume.lua" />
+        <sourceFile filename="scripts/StackAssistUtil.lua" />
+        <sourceFile filename="scripts/StackAssistDebug.lua" />
+        <sourceFile filename="scripts/StackAssistDetection.lua" />
+        <sourceFile filename="scripts/StackAssistPlacement.lua" />
+        <sourceFile filename="events/StackAssistTransferEvent.lua" />
+        <sourceFile filename="scripts/StackAssist.lua" />
+    </extraSourceFiles>
+    <l10n filenamePrefix="language/l10n" />
+    <actions>
+        <action name="STACKASSIST_STACK" category="VEHICLE" axisType="HALF" ignoreComboMask="false" />
+        <action name="STACKASSIST_TOGGLE" category="VEHICLE" axisType="HALF" ignoreComboMask="false" />
+        <action name="STACKASSIST_DEBUG" category="VEHICLE" axisType="HALF" ignoreComboMask="false" />
+    </actions>
+
+    <inputBinding>
+        <actionBinding action="STACKASSIST_STACK">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lctrl KEY_lshift KEY_s" />
+        </actionBinding>
+        <actionBinding action="STACKASSIST_TOGGLE">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lshift KEY_s" />
+        </actionBinding>
+        <actionBinding action="STACKASSIST_DEBUG">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lctrl KEY_lshift KEY_d" />
+        </actionBinding>
+    </inputBinding>
+</modDesc>
